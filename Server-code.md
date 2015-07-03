@@ -15,7 +15,7 @@ Before setup() function we define some global variables:
 
 Finally we will create a Server that listens for an incoming connections on the specified port:
 
-     EthernetServer server(80);
+     EthernetServer server(60001);
 
 In the **setup()** function we define what is the function of the button and we start Ethernet and Server connections.
 With the `Serial.begin(9600);` we set the data rate in bits per seconds (baud) for Serial data transmission.
