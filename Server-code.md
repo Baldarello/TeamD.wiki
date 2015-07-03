@@ -2,9 +2,9 @@ Each Arduino sketch consists of two distinct function: `void setup()` used to in
 
 Moreover a library "Serial" allows communication between Arduino and your computer through a window called "Serial Monitor".
 
-Let's start with the code implementation for our Server board.
+Let's start with the code implementation for our Server board!
 
-Before setup() function we define some global variables.
+Before setup() function we define some global variables:
 
     byte MAC [] = {...}; // MAC address is on your board
     IPAddress ip(192,168,1,1);
@@ -13,13 +13,13 @@ Before setup() function we define some global variables.
     int buttonState = 0;
     int count=0; // it decides if the character to transmit will be a '.' or a '_'
 
-Finally we will create a Server that listens for an incoming connections on the specified port
+Finally we will create a Server that listens for an incoming connections on the specified port:
 
      EthernetServer server(80);
 
 In the **setup()** function we define what is the function of the button and we start Ethernet and Server connections.
 With the `Serial.begin(9600);` we set the data rate in bits per seconds (baud) for Serial data transmission.
-Finally we print to serial port the Server IP and the IP address of the Ethernet shield obtained by `Ethernet.localIP()`
+Finally we print to serial port the Server IP and the IP address of the Ethernet shield obtained by `Ethernet.localIP()`.
 
     void setup() {
     pinMode(button, INPUT);
