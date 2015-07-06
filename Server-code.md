@@ -91,15 +91,15 @@ With this chunk of code i can check if a client is connected, notify it in the S
 
 Here we generate the dot or the line, according how much time we press the button, and we send it to the Client with `client.write();`
 
-     client.write("0"); //comunico al client che non sto digitando nulla
+     client.write("0"); //send to the Client that I'm not saying anything
 
-        leggi = Serial.read(); //Lettura per eventuale stop del client da parte del server
+        leggi = Serial.read(); //Check for the manual stop of the connection from the Server side
 
      switch (leggi){
 
       case'.':
        delay(1);
-     // Chiudo la connessione al client
+     //I close the connection
      client.write("\nIl server ha chiuso la connessione\n");
      client.stop();
      Serial.println("Client disconnesso manualmente!");
