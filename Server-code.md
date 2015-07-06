@@ -37,27 +37,77 @@ Finally we print to serial port the Server IP and the IP address of the Ethernet
 Now this is the "main" of our Server side.
 
     void loop() {
-    //verifico la presenza di un client connesso
-    EthernetClient client = server.available();
-    if (client) {
-    Serial.println("Nuovo client connesso!");`
-    boolean currentLineIsBlank = true;
-    // Aspetto informazioni dal client
-    while (client.connected()) {
-    if (client.available()) {
-    char c=client.read();
-    Serial.write(c);
-    if (c == '\n' && currentLineIsBlank) {
-      //Qui posso inviare una risposta al client
-    break;
-    }
-    if (c == '\n') {
-      // Nuova linea
+    
+     EthernetClient client = server.available(); //check if a client is connected
+     if (client) {
+     Serial.println("Nuovo client connesso!");`
+     boolean currentLineIsBlank = true;
+      // Wait the information from the client
+     while (client.connected()) {
+     if (client.available()) {
+     char c=client.read();
+     Serial.write(c);
+     if (c == '\n' && currentLineIsBlank) {
+      //If i want here i can put a answer for the client
+     break;
+     }
+     if (c == '\n') {
+      // New line
       currentLineIsBlank = true;
-    } 
-    else if (c != '\r') {
-      //Ho ricevuto un carattere
+     } 
+     else if (c != '\r') {
+      //I've got a character
       currentLineIsBlank = false;
-    }
-    }
-    }
+     }
+     }
+     }
+
+With this chunk of code i can check if a client is connected, notify it in the Server console, and if wanted write back something to the Client.
+
+     while(1){ //Here we sent to the Client the information
+
+      buttonState= digitalRead(button);//Button state
+
+     while(buttonState == LOW && conta>=0 && conta <=200){// Loop for find if I send a dot '.' or a line '_'
+     conta++;
+     buttonState= digitalRead(button);
+     }
+
+     if(conta > 2 && conta <=120){
+     Serial.print(".");
+     client.write("."); //Send to the Client '.'
+
+     conta=0;
+
+     }else
+     if(conta>120)
+     {
+     Serial.print("");
+     client.write(""); //Send to the Client '_'
+
+     conta=0;
+
+     } 
+
+Here we generate the dot or the line, according how much time we press the button, and we send it to the Client with `client.write();`
+
+     client.write("0"); //comunico al client che non sto digitando nulla
+
+        leggi = Serial.read(); //Lettura per eventuale stop del client da parte del server
+
+     switch (leggi){
+
+      case'.':
+       delay(1);
+     // Chiudo la connessione al client
+     client.write("\nIl server ha chiuso la connessione\n");
+     client.stop();
+     Serial.println("Client disconnesso manualmente!");
+
+      break;
+
+     }
+     }
+
+     }
+     }
