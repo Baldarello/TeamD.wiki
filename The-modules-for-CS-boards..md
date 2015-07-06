@@ -10,6 +10,7 @@ For the Server module we need 4x resistor(1x 330Ω, 1x 10Ω, 1x 47kΩ, 1x 100kΩ
 ![Server module](http://puu.sh/iORTi/353d4d039e.jpg)
 ![Server module](http://puu.sh/iORRB/e82cf8bd29.jpg)
 ![Server Module ](http://puu.sh/iORPv/7c6b931014.jpg)
+![Electrical circuit](http://puu.sh/iPdhU/d0d2a03842.png)
                      IMMAGINE DEL CIRCUITO
 
  In this case we didn't use a breadboard(because we use a PTH (Pass-Through Hole)), but if you prefer, you are free to use it.
