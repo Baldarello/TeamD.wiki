@@ -111,3 +111,5 @@ Here we generate the dot or the line, according how much time we press the butto
 
      }
      }
+
+In the last part we can close the connection and send to the Client this state of nothing inasmuch we are waiting some information from the button.
