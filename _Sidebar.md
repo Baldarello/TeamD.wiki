@@ -1,1 +1,5 @@
-[Preface](https://github.com/Baldarello/TeamD/wiki/Preface)
+1. [Preface](https://github.com/Baldarello/TeamD/wiki/Preface)
+1. [Software Download and board settings](https://github.com/Baldarello/TeamD/wiki/Software-Download-and-board-settings)
+1. [The modules for CS boards.](https://github.com/Baldarello/TeamD/wiki/The-modules-for-CS-boards.)
+1. [Server side](https://github.com/Baldarello/TeamD/wiki/Server-code)
+1. [Client side](https://github.com/Baldarello/TeamD/wiki/Client-side)
