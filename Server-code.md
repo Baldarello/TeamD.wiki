@@ -36,28 +36,28 @@ Finally we print to serial port the Server IP and the IP address of the Ethernet
 
 Now this is the "main" of our Server side.
 
-    void loop() {`
-  `//verifico la presenza di un client connesso`
-  `EthernetClient client = server.available();`
-  `if (client) {`
-  `Serial.println("Nuovo client connesso!");`
-  `boolean currentLineIsBlank = true;`
-  `// Aspetto informazioni dal client`
-  `while (client.connected()) {`
-  `if (client.available()) {`
-  `char c=client.read();`
-  `Serial.write(c);`
-  `if (c == '\n' && currentLineIsBlank) {`
-      `//Qui posso inviare una risposta al client`
-  `break;`
-    `}`
-    `if (c == '\n') {`
-      `// Nuova linea`
-      `currentLineIsBlank = true;`
-    `} `
-    `else if (c != '\r') {`
-      `//Ho ricevuto un carattere`
-      `currentLineIsBlank = false;`
-    `}`
-   `}`
-   `}`
+    void loop() {
+    //verifico la presenza di un client connesso
+    EthernetClient client = server.available();
+    if (client) {
+    Serial.println("Nuovo client connesso!");`
+    boolean currentLineIsBlank = true;
+    // Aspetto informazioni dal client
+    while (client.connected()) {
+    if (client.available()) {
+    char c=client.read();
+    Serial.write(c);
+    if (c == '\n' && currentLineIsBlank) {
+      //Qui posso inviare una risposta al client
+    break;
+    }
+    if (c == '\n') {
+      // Nuova linea
+      currentLineIsBlank = true;
+    } 
+    else if (c != '\r') {
+      //Ho ricevuto un carattere
+      currentLineIsBlank = false;
+    }
+    }
+    }
