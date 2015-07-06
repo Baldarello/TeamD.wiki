@@ -7,6 +7,8 @@ you need only to connect the jumper in the correct way. Pay special attention to
 The Client module is done.
 For the Server module we need 4x resistor(1x 330Ω, 1x 10Ω, 1x 47kΩ, 1x 100kΩ), 1x BJT transistor, 1x button, 1x LED(optional). Below the electrical circuit.
 
+![Server module](http://puu.sh/iORRB/e82cf8bd29.jpg)
+![Server Module ](http://puu.sh/iORPv/7c6b931014.jpg)
                      IMMAGINE DEL CIRCUITO E FOTO DEL MODULO
 
  In this case we didn't use a breadboard(because we use a PTH (Pass-Through Hole)), but if you prefer, you are free to use it.
