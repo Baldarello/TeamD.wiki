@@ -36,7 +36,7 @@ Finally we print to serial port the Server IP and the IP address of the Ethernet
 
 Now this is the "main" of our Server side.
 
-  `void loop() {`
+    void loop() {`
   `//verifico la presenza di un client connesso`
   `EthernetClient client = server.available();`
   `if (client) {`
