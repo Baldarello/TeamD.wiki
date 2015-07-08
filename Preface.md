@@ -1,7 +1,9 @@
 Welcome to the TeamD wiki!
 
 Hi everyone, today we are here to show our project made on a Intel Galileo board.
-Our project is a Open Source Arduino sketch, it makes possible the communication between two Galileo boards through the Ethernet port and with the C/S architecture. One board is used as Client and the other one works as Server.
+Our project is a Open Source Arduino sketch, it makes possible the communication between two Galileo boards through the Ethernet port, with a switch Ethernet and the C/S architecture.
+
+One board is used as Client and the other one works as Server.
 
 We will create two new modules for ours boards, one with a Button and a LED for the Server and one with a Buzzer for the Client.
 ![Boards](http://puu.sh/iRkUe/634695f313.jpg)
