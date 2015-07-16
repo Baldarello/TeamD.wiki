@@ -15,7 +15,7 @@ The process that concern our project is simple, after connected the Client board
 Video:
 [![ScreenShot](http://puu.sh/iVrgn/8e8fe31893.jpg)](https://www.youtube.com/watch?v=hg0yeDpxjBw)
 
-MORSE CODE
+**## MORSE CODE**
 
 What about the Morse Code?
 It is a method of transmitting text information as a series of on-off tones, lights, or clicks that can be directly understood by a skilled listener or observer without special equipment. 
